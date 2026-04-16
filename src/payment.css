@@ -1,0 +1,419 @@
+/* PAYMENT CSS */
+
+.payment-page {
+  position: relative;
+  min-height: 100vh;
+  background-color: #f8fafc;
+  font-family: 'Outfit', sans-serif;
+  color: #0f172a;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+.pay-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 24px;
+  background: #f8fafc;
+}
+
+.pay-brand {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: var(--brand-blue-dark);
+}
+
+/* Intro */
+.pay-intro {
+  padding: 16px 24px 24px;
+}
+
+.pay-eyebrow {
+  display: block;
+  font-size: 0.6rem;
+  font-weight: 800;
+  color: #94a3b8;
+  letter-spacing: 1.5px;
+  margin-bottom: 8px;
+}
+
+.pay-maintitle {
+  font-size: 2.6rem;
+  font-weight: 800;
+  color: #0f172a;
+  line-height: 1.1;
+  margin-bottom: 24px;
+  letter-spacing: -0.5px;
+}
+
+.pay-meta-row {
+  display: flex;
+}
+.meta-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.meta-col.border-left {
+  padding-left: 16px;
+  border-left: 1px solid #e2e8f0;
+}
+
+.meta-lbl {
+  font-size: 0.55rem;
+  font-weight: 800;
+  color: #64748b;
+  letter-spacing: 1px;
+}
+.meta-val {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--brand-blue-dark);
+}
+
+/* Amount Card */
+.pay-amount-section {
+  padding: 0 24px 24px;
+}
+
+.amount-card {
+  background: #f1f5f9;
+  border-radius: 20px;
+  padding: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.amt-left {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.amt-lbl {
+  font-size: 0.8rem;
+  color: #475569;
+  font-weight: 600;
+}
+
+.amt-val {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #0f172a;
+  line-height: 1;
+}
+
+.amt-right {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  align-items: flex-end;
+}
+
+.pill-small.dark {
+  background: var(--brand-blue-dark);
+  color: white;
+  font-size: 0.55rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  padding: 4px 10px;
+  border-radius: 8px;
+}
+
+/* Payment Methods */
+.pay-methods-section {
+  padding: 0 24px 24px;
+}
+
+.methods-heading {
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin-bottom: 20px;
+}
+
+.method-group {
+  background: white;
+  border-radius: 24px;
+  padding: 20px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+  margin-bottom: 16px;
+}
+
+.group-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.group-header.flex-between {
+  justify-content: space-between;
+}
+.gh-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.group-title {
+  font-size: 0.75rem;
+  font-weight: 800;
+  color: #0f172a;
+  letter-spacing: 1px;
+}
+
+.tiny-upi-badge {
+  background: #0f172a;
+  color: white;
+  font-size: 0.55rem;
+  font-weight: 800;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.saved-card-item {
+  background: #f8fafc;
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.card-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.c-name {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+.c-exp {
+  font-size: 0.65rem;
+  color: #64748b;
+}
+.card-cc-icon {
+  font-size: 1.2rem;
+}
+
+.upi-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.upi-box {
+  background: #f8fafc;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 16px 0;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.upi-box.outline {
+  background: transparent;
+  border: 1px solid #cbd5e1;
+}
+
+.upi-icon-wrap {
+  width: 40px;
+  height: 40px;
+  background: white;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.upi-icon-wrap.fill-blue {
+  background: var(--brand-blue-dark);
+}
+
+.gpay-logo {
+  font-size: 0.8rem;
+  font-weight: 300;
+  color: #5f6368;
+}
+
+.upi-box span {
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: #475569;
+}
+
+
+.method-list-items {
+  background: white;
+  border-radius: 24px;
+  padding: 8px 20px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+  display: flex;
+  flex-direction: column;
+}
+
+.list-item {
+  display: flex;
+  align-items: center;
+  padding: 16px 0;
+  gap: 16px;
+  cursor: pointer;
+}
+.list-item:not(:last-child) {
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.li-text {
+  flex: 1;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+/* Pay Summary Section */
+.pay-summary-section {
+  padding: 0 24px 24px;
+}
+
+.booking-summary-card {
+  background: white;
+  border-radius: 28px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.04);
+}
+
+.booking-img-header {
+  height: 140px;
+  position: relative;
+  background: #1e293b;
+}
+
+.booking-img-header img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.7;
+}
+
+.img-dark-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  padding: 16px 20px;
+}
+
+.b-car-name {
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: white;
+  margin-bottom: 4px;
+}
+.b-car-sub {
+  font-size: 0.7rem;
+  color: #cbd5e1;
+}
+
+.booking-breakdown-body {
+  padding: 24px 20px;
+}
+
+.b-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.b-row.mt-large {
+  margin-top: 24px;
+}
+
+.b-label {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #475569;
+}
+.b-val-bold {
+  font-size: 1rem;
+  font-weight: 800;
+  color: #0f172a;
+}
+
+.b-row.highlight .b-label-dark {
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: var(--brand-blue-dark);
+}
+.b-row.highlight .b-val-massive {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--brand-blue-dark);
+}
+
+.b-disclaimer {
+  font-size: 0.6rem;
+  font-style: italic;
+  color: #64748b;
+  margin-top: 16px;
+  line-height: 1.5;
+}
+
+/* Pay Action Footer */
+.pay-action-section {
+  padding: 0 24px 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.btn-pay-securely {
+  width: 100%;
+  background: var(--brand-blue-dark);
+  color: white;
+  font-size: 1.05rem;
+  font-weight: 700;
+  padding: 18px;
+  border-radius: 14px;
+  border: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(9, 44, 92, 0.2);
+  margin-bottom: 12px;
+  transition: transform 0.2s;
+}
+
+.btn-pay-securely:active {
+  transform: scale(0.98);
+}
+
+.pci-sec {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.pci-sec span {
+  font-size: 0.55rem;
+  font-weight: 800;
+  color: #94a3b8;
+  letter-spacing: 1px;
+}

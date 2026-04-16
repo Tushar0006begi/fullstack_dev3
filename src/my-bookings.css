@@ -1,0 +1,267 @@
+/* MY BOOKINGS PAGE STYLES */
+
+.my-bookings-page {
+  background-color: #fafbfe;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  color: var(--text-primary);
+  position: relative;
+  font-family: 'Inter', sans-serif;
+}
+
+.mb-header {
+  padding: 24px 20px 12px;
+  background-color: transparent;
+}
+
+.mb-title {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--brand-blue-dark);
+  letter-spacing: -1px;
+}
+
+.mb-content {
+  padding: 0 20px 32px;
+  flex: 1;
+}
+
+.mb-intro {
+  margin-bottom: 24px;
+}
+
+.mb-desc {
+  font-size: 0.95rem;
+  color: #475569;
+  line-height: 1.5;
+}
+
+/* Booking Card */
+.booking-card {
+  background: white;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);
+  border: 1px solid rgba(0,0,0,0.03);
+}
+
+.bk-image-wrap {
+  position: relative;
+  width: 100%;
+  height: 200px;
+  background: #f1f5f9;
+}
+
+.bk-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.bk-status-badge {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  z-index: 2;
+  backdrop-filter: blur(10px);
+}
+
+.bk-status-badge.confirmed {
+  background: rgba(255, 255, 255, 0.9);
+  color: var(--brand-blue-dark);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.bk-details {
+  padding: 24px;
+}
+
+.bk-car-name {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin-bottom: 16px;
+  line-height: 1.2;
+}
+
+.bk-info-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.bk-info-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.bk-info-item svg {
+  color: var(--brand-blue-dark);
+}
+
+.bk-divider {
+  height: 1px;
+  background: #f1f5f9;
+  margin: 24px 0;
+}
+
+/* Owner Section */
+.owner-eyebrow {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #94a3b8;
+  margin-bottom: 12px;
+}
+
+.owner-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.owner-avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid white;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.owner-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.owner-name {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.owner-meta {
+  font-size: 0.8rem;
+  color: #64748b;
+  margin-top: 2px;
+}
+
+.owner-actions {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.oa-btn {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px;
+  border-radius: 12px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.oa-btn:active {
+  transform: scale(0.98);
+}
+
+.oa-btn.secondary {
+  background: #f8fafc;
+  color: var(--brand-blue-dark);
+  border: 1px solid #e2e8f0;
+}
+
+.oa-btn.primary {
+  background: var(--brand-blue-dark);
+  color: white;
+  border: 1px solid var(--brand-blue-dark);
+}
+
+/* Booking actions bottom */
+.bk-booking-actions {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid #f1f5f9;
+  padding-top: 16px;
+}
+
+.bk-action-link {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  background: none;
+  border: none;
+  padding: 4px 0;
+  cursor: pointer;
+}
+
+.bk-action-link:hover {
+  color: var(--text-primary);
+  text-decoration: underline;
+}
+
+/* Spacer */
+.bottom-nav-spacer {
+  height: 90px;
+}
+
+/* Bottom Nav */
+.mb-bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 80px;
+  background: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 32px;
+  box-shadow: 0 -4px 20px rgba(0,0,0,0.03);
+  z-index: 100;
+}
+
+.mb-bottom-nav .r-nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  color: #94a3b8;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.mb-bottom-nav .r-nav-item span {
+  font-size: 0.6rem;
+  letter-spacing: 0.5px;
+  font-weight: 700;
+}
+
+.mb-bottom-nav .r-nav-item.active {
+  color: var(--brand-blue-dark);
+}
+
+.outline-icon-wrap svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+}

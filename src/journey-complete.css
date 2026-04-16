@@ -1,0 +1,302 @@
+/* JOURNEY COMPLETE PAGE STYLES */
+
+.journey-complete-page {
+  background-color: #fafbfe;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: 'Inter', sans-serif;
+  color: var(--text-primary);
+  position: relative;
+}
+
+/* Header */
+.jc-header {
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.icon-btn-transparent {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.jc-brand-title {
+  font-weight: 800;
+  font-size: 1rem;
+  color: var(--brand-blue-dark);
+}
+
+.jc-header-right-btn {
+  background-color: #1e293b;
+  border-radius: 8px;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+/* Main Content */
+.jc-main {
+  flex: 1;
+  padding: 0 20px;
+  padding-bottom: 40px;
+}
+
+.jc-intro {
+  margin-top: 16px;
+  margin-bottom: 32px;
+}
+
+.jc-title {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: var(--brand-blue-dark);
+  letter-spacing: -1px;
+  margin-bottom: 12px;
+}
+
+.jc-subtitle {
+  font-size: 0.95rem;
+  color: #475569;
+  line-height: 1.5;
+}
+
+/* Base Card Styles */
+.jc-card {
+  background-color: white;
+  border-radius: 16px;
+  overflow: hidden;
+  margin-bottom: 32px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.02);
+}
+
+.eyebrow-label {
+  display: block;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: #94a3b8;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.eyebrow-label.center {
+  text-align: center;
+}
+
+.eyebrow-label.mt-5 {
+  margin-top: 24px;
+}
+
+.item-title {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: var(--brand-blue-dark);
+  margin-bottom: 20px;
+}
+
+.item-title.center {
+  text-align: center;
+}
+
+/* Rating Stars */
+.rating-stars {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.rating-stars.center {
+  justify-content: center;
+}
+
+.star-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.1s ease;
+}
+
+.star-btn:active {
+  transform: scale(0.9);
+}
+
+/* Vehicle Card Specifics */
+.vc-image-container {
+  width: 100%;
+  height: 240px;
+  background-color: #1e293b; /* Dark bg to match the image style */
+  position: relative;
+}
+
+.vc-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.vc-body {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Shared Textarea */
+.jc-textarea {
+  width: 100%;
+  min-height: 100px;
+  border: none;
+  background-color: #f1f5f9;
+  border-radius: 12px;
+  padding: 16px;
+  font-size: 0.95rem;
+  color: var(--text-primary);
+  resize: vertical;
+  font-family: inherit;
+  outline: none;
+}
+
+.jc-textarea::placeholder {
+  color: #94a3b8;
+}
+
+.jc-textarea:focus {
+  box-shadow: 0 0 0 2px var(--brand-blue-dark);
+}
+
+/* Host Card Specifics */
+.host-card {
+  background-color: #f8fafc;
+  padding: 32px 24px 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border: 1px solid #f1f5f9;
+  box-shadow: none; /* Subtler for host block */
+}
+
+.hc-avatar-wrapper {
+  position: relative;
+  width: 72px;
+  height: 72px;
+  margin-bottom: 24px;
+}
+
+.hc-avatar {
+  width: 100%;
+  height: 100%;
+  border-radius: 16px; /* Rounded square similar to design */
+  object-fit: cover;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  border: 2px solid white;
+}
+
+.hc-verified-badge {
+  position: absolute;
+  bottom: -6px;
+  right: -6px;
+  background: white;
+  border-radius: 50%;
+  padding: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hc-question {
+  font-size: 0.9rem;
+  color: #475569;
+  text-align: center;
+  margin-bottom: 24px;
+  max-width: 250px;
+}
+
+/* Private Feedback Section */
+.jc-feedback-section {
+  margin-bottom: 24px;
+}
+
+.feedback-title {
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--brand-blue-dark);
+  margin-bottom: 8px;
+}
+
+.feedback-desc {
+  font-size: 0.9rem;
+  color: #64748b;
+  margin-bottom: 16px;
+  line-height: 1.4;
+}
+
+.jc-textarea.light-bg {
+  background-color: #f1f5f9;
+}
+
+/* Bottom Actions */
+.bottom-nav-spacer {
+  height: 120px;
+}
+
+.jc-bottom-actions {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: white;
+  padding: 20px;
+  display: flex;
+  gap: 16px;
+  box-shadow: 0 -4px 24px rgba(0,0,0,0.06);
+  z-index: 100;
+}
+
+.jc-btn-skip {
+  flex: 1;
+  background-color: #f1f5f9;
+  color: var(--brand-blue-dark);
+  border: none;
+  font-weight: 700;
+  font-size: 0.95rem;
+  padding: 16px 0;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.jc-btn-skip:active {
+  transform: scale(0.98);
+}
+
+.jc-btn-submit {
+  flex: 1;
+  background-color: var(--brand-blue-dark);
+  color: white;
+  border: none;
+  font-weight: 700;
+  font-size: 0.95rem;
+  padding: 16px 0;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 12px rgba(13, 33, 62, 0.2);
+}
+
+.jc-btn-submit:active {
+  transform: scale(0.98);
+}

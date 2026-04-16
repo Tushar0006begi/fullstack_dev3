@@ -1,0 +1,367 @@
+/* RENTAL MAP STYLES */
+
+.rental-map-page {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  font-family: 'Outfit', sans-serif;
+  background-color: #8da1aa; /* base map color behind image */
+}
+
+/* Base Map layer simulating a map background */
+.rental-map-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  /* Using gradients to emulate a stylized map from the mockup */
+  background-color: #8da1aa;
+  background-image: 
+    linear-gradient(rgba(255, 255, 255, 0.25) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.25) 1px, transparent 1px),
+    linear-gradient(45deg, rgba(255, 255, 255, 0.15) 2px, transparent 2px),
+    linear-gradient(-45deg, rgba(255, 255, 255, 0.15) 2px, transparent 2px);
+  background-size: 80px 80px, 80px 80px, 120px 120px, 80px 80px;
+}
+
+.rental-ui-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  pointer-events: none; /* Let clicks pass through empty areas to the map */
+}
+
+.rental-ui-overlay > * {
+  pointer-events: auto; /* Re-enable for UI elements */
+}
+
+/* Header */
+.rental-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 24px;
+  background: rgba(255, 255, 255, 0.85); /* semi-transparent header */
+  backdrop-filter: blur(12px);
+  padding-bottom: 24px; /* extra padding to merge into search card */
+}
+
+.rental-brand-title {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--brand-blue-dark);
+}
+
+.rental-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px; /* Squircle avatar */
+  overflow: hidden;
+  border: 1px solid rgba(0,0,0,0.1);
+  background: white;
+}
+
+.rental-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Floating Search System */
+.search-floating-section {
+  padding: 0 20px;
+  margin-top: -12px; /* Overlap with header */
+}
+
+.search-params-card {
+  background: white;
+  border-radius: 16px;
+  display: flex;
+  align-items: stretch;
+  padding: 12px 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  margin-bottom: 16px;
+}
+
+.param-block {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.param-block.left { padding-right: 12px; }
+.param-block.right { padding-left: 12px; }
+
+.param-divider {
+  width: 1px;
+  background: #e2e8f0;
+  margin: 4px 0;
+}
+
+.param-label {
+  font-size: 0.6rem;
+  font-weight: 800;
+  color: #94a3b8;
+  letter-spacing: 0.5px;
+  margin-bottom: 6px;
+}
+
+.param-val {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #0f172a;
+  line-height: 1.3;
+}
+
+.param-val svg {
+  color: var(--brand-blue-dark);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+/* Filter Pills Row */
+.pills-scroll-row {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding-bottom: 8px; /* shadow clipping */
+}
+.pills-scroll-row::-webkit-scrollbar { display: none; }
+
+.filter-pill {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 18px;
+  border-radius: 12px;
+  border: none;
+  font-size: 0.85rem;
+  font-weight: 700;
+  background: rgba(248, 250, 252, 0.95);
+  backdrop-filter: blur(4px);
+  color: #1e293b;
+  cursor: pointer;
+  white-space: nowrap;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.filter-pill.active {
+  background: var(--brand-blue-dark);
+  color: white;
+}
+.filter-pill.active svg { color: white; }
+
+/* Map Pin */
+.map-center-pin {
+  margin: auto;
+  width: 48px;
+  height: 48px;
+  background: white;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--brand-blue-dark);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* Focused Car Card */
+.focused-car-section {
+  margin-top: auto;
+  padding: 0 16px 120px; /* offset for bottom nav */
+}
+
+.rental-car-card {
+  background: white;
+  border-radius: 28px;
+  overflow: hidden;
+  box-shadow: 0 16px 40px rgba(0,0,0,0.2);
+}
+
+.rental-car-img-wrap {
+  width: 100%;
+  height: 180px;
+  background: #111; /* fallback for mockup */
+  position: relative;
+}
+
+.status-badge-overlay {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  background: #0d3b84; /* Deep blue badge */
+  color: white;
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  padding: 6px 12px;
+  border-radius: 12px;
+}
+
+.rental-car-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  /* Adjust image handling based on how your images look. */
+}
+
+.rental-car-content {
+  padding: 20px 24px;
+}
+
+.card-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 8px;
+}
+
+.car-name {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin-bottom: 2px;
+}
+
+.car-sub {
+  font-size: 0.85rem;
+  color: #64748b;
+  font-weight: 500;
+}
+
+.btn-favorite {
+  width: 44px;
+  height: 44px;
+  background: #dbeafe; /* light blue */
+  color: var(--brand-blue-dark);
+  border: none;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.car-metas {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  color: #0f172a;
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+
+.meta-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.meta-item svg {
+  color: var(--brand-blue-dark);
+}
+
+.meta-dot {
+  color: #cbd5e1;
+}
+
+.card-footer-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.price-bold {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--brand-blue-dark);
+  line-height: 1;
+}
+
+.price-unit {
+  font-size: 0.85rem;
+  color: #64748b;
+  font-weight: 600;
+  margin-left: 4px;
+}
+
+.btn-reserve {
+  background: var(--brand-blue-dark);
+  color: white;
+  font-size: 1rem;
+  font-weight: 700;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 14px;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(9, 44, 92, 0.2);
+  transition: transform 0.2s;
+}
+
+.btn-reserve:active {
+  transform: scale(0.96);
+}
+
+/* Bottom Navigation (Rental Version) */
+.rental-bottom-nav {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  background: #f8fafc;
+  display: flex;
+  justify-content: space-around;
+  padding: 12px 0 24px; /* include safe area */
+  box-shadow: 0 -4px 24px rgba(0,0,0,0.05);
+}
+
+.r-nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  color: #64748b;
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+}
+
+.r-nav-item.active {
+  color: var(--brand-blue-dark);
+}
+
+.fill-icon-wrap {
+  width: 52px;
+  height: 32px;
+  background: #dbeafe;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--brand-blue-dark);
+}
+
+.r-nav-item:not(.active) svg {
+  margin: 4px 0;
+}
+
+/* Utilities */
+.fade-in { animation: fadeIn 0.4s ease forwards; opacity: 0; }
+.delay-1 { animation-delay: 0.1s; }
+.delay-2 { animation-delay: 0.2s; }
+.delay-3 { animation-delay: 0.3s; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }

@@ -1,0 +1,427 @@
+/* BUYER MAP PAGE STYLES */
+
+.buyer-map-page {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  background-color: #8da1aa; /* base map color */
+  font-family: 'Outfit', sans-serif;
+  color: var(--text-primary);
+}
+
+/* Map Background Simulation */
+.map-layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 0;
+  /* Simulating a street map texture with CSS */
+  background-image: 
+    linear-gradient(45deg, rgba(255,255,255,0.4) 1px, transparent 1px),
+    linear-gradient(-45deg, rgba(255,255,255,0.4) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.2) 2px, transparent 2px),
+    linear-gradient(0deg, rgba(255,255,255,0.2) 2px, transparent 2px);
+  background-size: 80px 80px, 80px 80px, 200px 200px, 200px 200px;
+  background-position: 0 0, 0 0, 50px 50px, 50px 50px;
+}
+
+/* Overlay gradient to match image lighting */
+.map-overlay {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 50%, transparent 40%, rgba(0,0,0,0.3) 100%);
+  pointer-events: none;
+}
+
+/* Header */
+.map-header {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 24px;
+  background: #e2e8f0; /* Solid grey header */
+  height: 70px;
+}
+
+.brand-title {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--brand-blue-dark);
+}
+
+.icon-btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.avatar-placeholder {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.avatar-placeholder img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Search Container */
+.map-search-container {
+  position: absolute;
+  top: 80px;
+  left: 20px;
+  right: 20px;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.search-bar {
+  background: white;
+  border-radius: 16px;
+  padding: 14px 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+}
+
+.search-input {
+  flex: 1;
+  border: none;
+  font-size: 1rem;
+  font-family: inherit;
+  color: var(--text-primary);
+  outline: none;
+}
+
+.search-input::placeholder {
+  color: #94a3b8;
+}
+
+.search-divider {
+  width: 1px;
+  height: 24px;
+  background: #e2e8f0;
+}
+
+.filter-btn {
+  background: transparent;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 4px;
+}
+
+/* horizontal pills */
+.filter-pills {
+  display: flex;
+  gap: 12px;
+  overflow-x: auto;
+  padding-bottom: 8px; /* For scrollbar if visible */
+  scrollbar-width: none; /* Firefox */
+}
+
+.filter-pills::-webkit-scrollbar {
+  display: none;
+}
+
+.pill {
+  background: white;
+  color: #1e293b;
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 8px 20px;
+  border-radius: 20px;
+  white-space: nowrap;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  cursor: pointer;
+}
+
+.pill.active {
+  background: var(--brand-blue-dark);
+  color: white;
+}
+
+/* Map Interactive Layer */
+.map-interactive-area {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 5;
+  pointer-events: none; /* Let clicks pass to map if implemented */
+}
+
+/* Price Marker Overlay */
+.price-marker {
+  position: absolute;
+  top: 35%;
+  left: 30%;
+  background: white;
+  color: var(--brand-blue-dark);
+  font-size: 0.95rem;
+  font-weight: 700;
+  padding: 8px 16px;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+/* Controls */
+.map-controls {
+  position: absolute;
+  right: 16px;
+  top: 40%;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  pointer-events: auto;
+}
+
+.control-btn {
+  background: white;
+  border: none;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+  cursor: pointer;
+}
+
+.target-btn {
+  border-radius: 12px;
+}
+
+.zoom-controls {
+  display: flex;
+  flex-direction: column;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+}
+
+.zoom-btn {
+  box-shadow: none;
+  border-radius: 0;
+}
+
+.zoom-btn.border-b {
+  border-bottom: 1px solid #e2e8f0;
+}
+
+/* Car Carousel */
+.car-carousel {
+  position: absolute;
+  bottom: 90px; /* Above nav bar */
+  left: 0;
+  right: 0;
+  z-index: 10;
+  display: flex;
+  gap: 16px;
+  padding: 0 20px;
+  overflow-x: auto;
+  scrollbar-width: none;
+  scroll-snap-type: x mandatory;
+}
+
+.car-carousel::-webkit-scrollbar {
+  display: none;
+}
+
+.car-card {
+  min-width: 85%;
+  background: white;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 12px 32px rgba(0,0,0,0.15);
+  scroll-snap-align: center;
+}
+
+.dummy-card {
+  min-width: 10%; /* Just to show it peeking */
+  background: white;
+  scroll-snap-align: start;
+}
+
+.car-card-img-wrap {
+  position: relative;
+  width: 100%;
+  height: 180px;
+  background: #f1f5f9;
+}
+
+.heart-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 36px;
+  height: 36px;
+  background: white;
+  border: none;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.car-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.car-card-content {
+  position: relative;
+  padding: 16px 20px 20px;
+}
+
+.card-top-row {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 4px;
+}
+
+.car-eyebrow {
+  font-size: 0.65rem;
+  font-weight: 800;
+  color: #64748b;
+  letter-spacing: 1px;
+  margin-bottom: 2px;
+}
+
+.car-price {
+  position: absolute;
+  top: 16px;
+  right: 20px;
+  text-align: right;
+}
+
+.price-val {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--brand-blue-dark);
+}
+
+.price-unit {
+  font-size: 0.8rem;
+  color: #64748b;
+  font-weight: 500;
+}
+
+.car-title {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin-bottom: 16px;
+  max-width: 65%;
+}
+
+.car-meta {
+  display: flex;
+  gap: 16px;
+}
+
+.meta-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--brand-blue-dark);
+}
+
+.meta-item svg {
+  color: var(--brand-blue-dark);
+}
+
+.meta-item.rating {
+  margin-left: auto;
+  color: #1e293b;
+}
+
+/* Bottom Nav Bar */
+.buyer-bottom-nav {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 80px;
+  background: rgba(235, 238, 242, 0.95);
+  backdrop-filter: blur(20px);
+  border-top-left-radius: 24px;
+  border-top-right-radius: 24px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding-bottom: env(safe-area-inset-bottom);
+  z-index: 20;
+}
+
+.b-nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  color: #94a3b8;
+  cursor: pointer;
+  flex: 1;
+}
+
+.icon-wrap {
+  width: 48px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 16px;
+  transition: background 0.2s;
+}
+
+.b-nav-item span {
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+.b-nav-item.active {
+  color: var(--brand-blue-dark);
+}
+
+.b-nav-item.active .icon-wrap {
+  background: #dbeafe;
+}
+
+
+/* Animations */
+.fade-in {
+  animation: fadeIn 0.4s ease forwards;
+  opacity: 0;
+}
+
+.delay-1 { animation-delay: 0.1s; }
+.delay-2 { animation-delay: 0.2s; }
+.delay-3 { animation-delay: 0.3s; }
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

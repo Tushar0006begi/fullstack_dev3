@@ -1,0 +1,302 @@
+/* PORTFOLIO / MY LISTINGS PAGE STYLES */
+
+.portfolio-page {
+  background-color: #fafbfe;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  color: var(--text-primary);
+  position: relative;
+}
+
+.portfolio-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  background-color: transparent;
+}
+
+.icon-btn {
+  color: var(--brand-blue-dark);
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.header-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--brand-blue-dark);
+}
+
+.portfolio-content {
+  padding: 12px 24px 32px;
+  flex: 1;
+}
+
+.title-area {
+  margin-bottom: 24px;
+}
+
+.main-title {
+  font-size: 3.2rem;
+  font-weight: 800;
+  color: var(--brand-blue-dark);
+  letter-spacing: -1.5px;
+  margin-bottom: 12px;
+}
+
+.main-desc {
+  font-size: 0.95rem;
+  color: #475569;
+  line-height: 1.5;
+  max-width: 90%;
+}
+
+.cars-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.car-card {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+}
+
+.car-image-wrapper {
+  position: relative;
+  width: 100%;
+  height: 200px;
+  background: #000; /* Dark bg for contrast as per prompt */
+}
+
+.car-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.status-badge {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.status-badge.live {
+  background: var(--brand-blue-dark);
+  color: white;
+}
+
+.status-badge.draft {
+  background: #dbeafe; /* lighter blue */
+  color: var(--brand-blue-dark);
+}
+
+.car-details {
+  padding: 20px;
+}
+
+.car-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.car-name {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  max-width: 65%;
+  line-height: 1.2;
+}
+
+.car-price {
+  text-align: right;
+}
+
+.price-amount {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--brand-blue-dark);
+}
+
+.price-unit {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+}
+
+.car-features {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.feature {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.feature svg {
+  color: var(--text-secondary);
+}
+
+.car-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.action-btn {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: all 0.2s ease;
+  text-align: center;
+}
+
+.btn-edit {
+  background: #f8fafc;
+  color: var(--brand-blue-dark);
+}
+
+.btn-publish {
+  background: var(--brand-blue-dark);
+  color: white;
+}
+
+.more-btn {
+  padding: 0 12px;
+  border-radius: 8px;
+  background: #f8fafc;
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.add-vehicle-card {
+  background: #f8fafc;
+  border: 2px dashed #cbd5e1;
+  border-radius: 20px;
+  padding: 32px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.add-vehicle-card:active {
+  transform: scale(0.98);
+}
+
+.plus-circle {
+  width: 48px;
+  height: 48px;
+  background: white;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--brand-blue-dark);
+  margin-bottom: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+}
+
+.add-vehicle-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.add-vehicle-desc {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+/* Spacer */
+.bottom-nav-spacer {
+  height: 90px;
+}
+
+/* Custom Bottom Nav layout for Portfolio */
+.portfolio-bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 80px;
+  background: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 32px;
+  box-shadow: 0 -4px 20px rgba(0,0,0,0.03);
+  z-index: 100;
+}
+
+.portfolio-bottom-nav .nav-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  color: #94a3b8;
+  transition: all 0.2s ease;
+}
+
+.portfolio-bottom-nav .nav-item svg {
+  width: 24px;
+  height: 24px;
+}
+
+.portfolio-bottom-nav .nav-item span {
+  font-size: 0.6rem;
+  letter-spacing: 0.5px;
+  font-weight: 700;
+}
+
+.portfolio-bottom-nav .nav-item.active {
+  color: var(--brand-blue-dark);
+}
+
+/* Hovering FAB */
+.fab-btn {
+  position: absolute;
+  top: -24px; /* Sticks out above nav */
+  right: 24px;
+  width: 56px;
+  height: 56px;
+  background: var(--brand-blue-dark);
+  color: white;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 24px rgba(9, 44, 92, 0.3);
+  z-index: 110;
+  transition: transform 0.2s ease;
+}
+
+.fab-btn:active {
+  transform: scale(0.95);
+}
